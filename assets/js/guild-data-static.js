@@ -1,5 +1,5 @@
 /* 靜態快取資料 — 由 guild-api.js 優先讀取，無需每次連線至 Google Apps Script */
-/* generatedAt: 2026-10-30T14:38:13.924Z */
+/* generatedAt: 2026-12-11T04:15:22.161Z */
 window.GUILD_STATIC_DATA = {
   "news": [
     {
@@ -256,6 +256,159 @@ window.GUILD_STATIC_DATA = {
     }
   ],
   "gallery": [
+    {
+      "id": "ALB-0012",
+      "date": "115-12-9",
+      "rocDate": "115.12.9",
+      "category": "活動花絮",
+      "title": "長青幸福卡對糧商業衝擊協調會",
+      "summary": "為會員發聲！守護傳統米糧零售業的經營權益\n【長青幸福卡政策影響地方產業協調會】\n本會由蘇建彰理事長帶領米店會員及民營碾米加工廠業者共同出席，針對長青幸福卡自10月1日起擴大至農漁會門市購物後，對地方傳統米店及上游民營碾米加工廠所造成的營運衝擊，向縣府及相關單位提出業界心聲。\n政策實施以來，會員陸續反映，原本固定向住家附近米店購買白米的長者，轉往農會使用福利點數購米，造成傳統米店銷售量下滑，連帶影響上游碾米加工廠出貨量，部分業者反映營業業績下滑近三成，對地方米糧產業經營造成不小壓力。\n本會始終支持政府照顧長者的美意，但福利政策的推動，也應兼顧地方產業的生存與發展。\n照顧長者不應犧牲地方產業，產業發展也應與社會福利相互兼顧。\n期盼縣府聽見業界的聲音，透過政策調整與通路多元化，真正達成：\n❤️ 長者福利有保障\n❤️ 地方店家有生存空間\n❤️ 政府施政更周全\n共同創造「政府、店家、長者福利」三贏的局面！",
+      "result": "感謝出席的理監事及會員，踴躍發言捍衛糧商業者的權益，希望新的縣府團隊能體恤業者的心聲",
+      "participantCount": "",
+      "coverImage": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_01.jpg",
+      "albumUrl": "",
+      "albumFolderId": "",
+      "albumFolderName": "長青幸福卡對糧商業衝擊協調會",
+      "albumFolderUrl": "",
+      "isHome": true,
+      "isPinned": false,
+      "sort": 8,
+      "createdAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "note": "uploaded to 圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會",
+      "photos": [
+        {
+          "photoId": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_01.jpg",
+          "activityId": "",
+          "activityTitle": "長青幸福卡對糧商業衝擊協調會",
+          "url": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_01.jpg",
+          "rawUrl": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_01.jpg",
+          "caption": "封面",
+          "isCover": true,
+          "isFeatured": true,
+          "sort": 1,
+          "createdAt": "2026-12-11",
+          "note": "admin_uploaded"
+        },
+        {
+          "photoId": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_02.jpg",
+          "activityId": "",
+          "activityTitle": "長青幸福卡對糧商業衝擊協調會",
+          "url": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_02.jpg",
+          "rawUrl": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_02.jpg",
+          "caption": "照片 2",
+          "isCover": false,
+          "isFeatured": true,
+          "sort": 2,
+          "createdAt": "2026-12-11",
+          "note": "admin_uploaded"
+        },
+        {
+          "photoId": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_03.jpg",
+          "activityId": "",
+          "activityTitle": "長青幸福卡對糧商業衝擊協調會",
+          "url": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_03.jpg",
+          "rawUrl": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_03.jpg",
+          "caption": "照片 3",
+          "isCover": false,
+          "isFeatured": true,
+          "sort": 3,
+          "createdAt": "2026-12-11",
+          "note": "admin_uploaded"
+        },
+        {
+          "photoId": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_04.jpg",
+          "activityId": "",
+          "activityTitle": "長青幸福卡對糧商業衝擊協調會",
+          "url": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_04.jpg",
+          "rawUrl": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_04.jpg",
+          "caption": "照片 4",
+          "isCover": false,
+          "isFeatured": true,
+          "sort": 4,
+          "createdAt": "2026-12-11",
+          "note": "admin_uploaded"
+        },
+        {
+          "photoId": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_05.jpg",
+          "activityId": "",
+          "activityTitle": "長青幸福卡對糧商業衝擊協調會",
+          "url": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_05.jpg",
+          "rawUrl": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_05.jpg",
+          "caption": "照片 5",
+          "isCover": false,
+          "isFeatured": true,
+          "sort": 5,
+          "createdAt": "2026-12-11",
+          "note": "admin_uploaded"
+        },
+        {
+          "photoId": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_06.jpg",
+          "activityId": "",
+          "activityTitle": "長青幸福卡對糧商業衝擊協調會",
+          "url": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_06.jpg",
+          "rawUrl": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_06.jpg",
+          "caption": "照片 6",
+          "isCover": false,
+          "isFeatured": true,
+          "sort": 6,
+          "createdAt": "2026-12-11",
+          "note": "admin_uploaded"
+        },
+        {
+          "photoId": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_07.jpg",
+          "activityId": "",
+          "activityTitle": "長青幸福卡對糧商業衝擊協調會",
+          "url": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_07.jpg",
+          "rawUrl": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_07.jpg",
+          "caption": "照片 7",
+          "isCover": false,
+          "isFeatured": true,
+          "sort": 7,
+          "createdAt": "2026-12-11",
+          "note": "admin_uploaded"
+        },
+        {
+          "photoId": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_08.jpg",
+          "activityId": "",
+          "activityTitle": "長青幸福卡對糧商業衝擊協調會",
+          "url": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_08.jpg",
+          "rawUrl": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_08.jpg",
+          "caption": "照片 8",
+          "isCover": false,
+          "isFeatured": true,
+          "sort": 8,
+          "createdAt": "2026-12-11",
+          "note": "admin_uploaded"
+        },
+        {
+          "photoId": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_09.jpg",
+          "activityId": "",
+          "activityTitle": "長青幸福卡對糧商業衝擊協調會",
+          "url": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_09.jpg",
+          "rawUrl": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_09.jpg",
+          "caption": "照片 9",
+          "isCover": false,
+          "isFeatured": false,
+          "sort": 9,
+          "createdAt": "2026-12-11",
+          "note": "admin_uploaded"
+        },
+        {
+          "photoId": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_10.jpg",
+          "activityId": "",
+          "activityTitle": "長青幸福卡對糧商業衝擊協調會",
+          "url": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_10.jpg",
+          "rawUrl": "圖庫/activities/115.12.9_長青幸福卡對糧商業衝擊協調會/photo_10.jpg",
+          "caption": "照片 10",
+          "isCover": false,
+          "isFeatured": false,
+          "sort": 10,
+          "createdAt": "2026-12-11",
+          "note": "admin_uploaded"
+        }
+      ]
+    },
     {
       "id": "ALB-0011",
       "date": "115-7-21",
