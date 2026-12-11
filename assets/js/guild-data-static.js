@@ -1,7 +1,26 @@
 /* 靜態快取資料 — 由 guild-api.js 優先讀取，無需每次連線至 Google Apps Script */
-/* generatedAt: 2026-12-11T04:15:22.161Z */
+/* generatedAt: 2026-12-11T08:50:43.000Z */
 window.GUILD_STATIC_DATA = {
   "news": [
+    {
+      "id": "NEWS-0013",
+      "date": "2026-12-11",
+      "rocDate": "115.12.11",
+      "category": "教育訓練",
+      "title": "【招生預告】116年產業新尖兵｜智慧農糧無人機應用實務班",
+      "summary": "政府補助課程（課程費用87,778元由勞動部產業新尖兵計畫補助），15～29歲待業青年可報名。建國科技大學上課 116/6/21～8/27，350小時，學無人機飛行、農噴植保、空拍影像辨識、組裝維修，具備無人機專業操作證應試能力。參訓期間每月學習獎勵金8,000元（依規定）。116/2/1 開放報名，名額25人。",
+      "coverImage": "./drone/share.jpg",
+      "location": "建國科技大學",
+      "registerUrl": "https://rice.net.tw/drone/",
+      "dmFileUrl": "",
+      "status": "公告",
+      "isHome": true,
+      "isPinned": true,
+      "sort": -1,
+      "createdAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "note": ""
+    },
     {
       "id": "NEWS-0012",
       "date": "2026-10-30",
