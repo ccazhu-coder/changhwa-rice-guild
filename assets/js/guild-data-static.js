@@ -1,5 +1,5 @@
 /* 靜態快取資料 — 由 guild-api.js 優先讀取，無需每次連線至 Google Apps Script */
-/* generatedAt: 2026-12-11T09:14:53.827Z */
+/* generatedAt: 2026-12-11T09:15:22.342Z */
 window.GUILD_STATIC_DATA = {
   "news": [
     {
@@ -36,7 +36,7 @@ window.GUILD_STATIC_DATA = {
       "createdAt": "2026-12-11",
       "updatedAt": "2026-12-11",
       "note": "",
-      "coverImage": "圖庫/news-covers/cover_1796980489907.png"
+      "coverImage": "圖庫/news-covers/cover_1796980517859.png"
     },
     {
       "id": "NEWS-0012",
