@@ -1,5 +1,5 @@
 /* 靜態快取資料 — 由 guild-api.js 優先讀取，無需每次連線至 Google Apps Script */
-/* generatedAt: 2026-12-11T09:12:39.854Z */
+/* generatedAt: 2026-12-11T09:13:22.062Z */
 window.GUILD_STATIC_DATA = {
   "news": [
     {
